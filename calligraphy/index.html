@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF"><meta name="color-scheme" content="light">
+<title>Calligraphy practice sheets | Amy Nguyen Studio</title>
+<meta name="description" content="Free printable calligraphy practice sheets. Pick a font, print, trace.">
+<link rel="canonical" href="https://amynguyen.studio/calligraphy/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://amynguyen.studio/calligraphy/">
+<meta property="og:title" content="Calligraphy practice sheets"><meta property="og:description" content="Free printable calligraphy practice sheets. Pick a font, print, trace.">
+<meta property="og:image" content="https://amynguyen.studio/calligraphy/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../public/favicon.svg"><link rel="icon" href="../favicon.ico"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DHB2BNWHZG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-DHB2BNWHZG");</script>
+<link rel="stylesheet" href="./styles.css?v=3">
+</head>
+<body>
+<div class="wrap">
+<header><a class="studio-crumb" href="/studio/"><span class="crumb-arrow" aria-hidden="true">↓</span>studio</a></header>
+<main>
+<h1>calligraphy practice<span>.</span></h1>
+<div class="grid">
+<section class="controls" aria-label="Choose your sheets">
+<label class="c-font" for="font">Font<select id="font"></select></label>
+<div class="sample" id="sample"></div>
+<label class="c-what" for="what">What to print<select id="what"></select></label>
+<fieldset class="paper"><legend>Paper</legend><div class="seg"><label><input type="radio" name="paper" value="a4"><span>A4</span></label><label><input type="radio" name="paper" value="letter"><span>US Letter</span></label></div></fieldset>
+<div class="btns"><button id="print" class="primary">Print</button><button id="download">Download PDF</button></div>
+<p id="msg" role="status"></p>
+</section>
+<section class="preview" aria-label="Preview">
+<div class="bar"><div class="where"><button id="back" class="back" hidden></button><h2 id="title"></h2></div><div class="step" id="step"><button id="prev" aria-label="Previous sheet"><svg viewBox="0 0 18 18"><path d="M11 3.5 5.500 9 11 14.500"/></svg></button><button id="next" aria-label="Next sheet"><svg viewBox="0 0 18 18"><path d="M7 3.500 12.500 9 7 14.500"/></svg></button></div></div>
+<div id="view"></div>
+</section>
+</div>
+</main>
+<footer>
+<p>The practice sheets are free to print. The letters come from open fonts, used under the <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>. The type designers didn’t make or endorse these sheets.</p>
+<details><summary>Fonts and sources</summary>
+<ul><li><a href="./licenses/pinyonscript-OFL.txt">Pinyon Script</a> © 2024 The Pinyon Project Authors</li><li><a href="./licenses/imperialscript-OFL.txt">Imperial Script</a> © 2008 The Imperial Script Project Authors</li><li><a href="./licenses/greatvibes-OFL.txt">Great Vibes</a> © 2015 The Great Vibes Pro Project Authors</li><li><a href="./licenses/italianno-OFL.txt">Italianno</a> © 2009 The Italianno Project Authors</li><li><a href="./licenses/tangerine-OFL.txt">Tangerine</a> © 2010, Toshi Omagari</li><li><a href="./licenses/alexbrush-OFL.txt">Alex Brush</a> © 2011 The Alex Brush Project Authors</li><li><a href="./licenses/allura-OFL.txt">Allura</a> © 2010 The Allura Project Authors</li><li><a href="./licenses/parisienne-OFL.txt">Parisienne</a> © 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI)</li><li><a href="./licenses/spacegrotesk-OFL.txt">Space Grotesk</a> © 2020 The Space Grotesk Project Authors</li></ul>
+<p>Paragraph: Marcus Aurelius, <i>Meditations</i> 2.1, trans. George Long (1862), public domain, <a href="https://www.gutenberg.org/ebooks/15877">Project Gutenberg #15877</a>. PDF tools: <a href="./licenses/pdf-lib-MIT.txt">pdf-lib</a> (MIT).</p>
+</details>
+</footer>
+</div>
+<noscript><p style="padding:24px">This tool needs JavaScript. You can still <a href="./packs/pinyonscript-2.pdf">download the Pinyon Script pack</a>.</p></noscript>
+<script src="./data.js?v=2"></script><script src="./app.js?v=2"></script>
+</body></html>
