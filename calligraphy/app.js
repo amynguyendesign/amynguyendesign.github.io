@@ -21,7 +21,7 @@
   function setOf(id) { return SETS.find(function (s) { return s[0] === id; }); }
   function isSet() { return !!setOf(what); }
   function label() { var s = SETS.find(function (x) { return x[0] === what; }); return s ? s[1] : pages()[0].title; }
-  function img(t) { return el('img', { className: 'sheet', loading: 'lazy', width: 840, height: 1188, alt: t.title + ' practice sheet', src: './sheets/' + font + '-' + V + '/' + t.id + '.webp' }); }
+  function img(t) { return el('img', { className: 'sheet', loading: 'lazy', width: 840, height: 1188, alt: t.title + ' practice sheet', src: './sheets/' + font + '-' + V + '/' + t.id + '.svg' }); }
 
   D.fonts.forEach(function (f) { $('font').append(el('option', { value: f.k, textContent: f.name + ' (' + f.style + ')' })); });
   var g = el('optgroup', { label: 'Sets' });
@@ -45,7 +45,7 @@
   function step(d) {
     var g = from && setOf(from)[2], list = g ? toc.filter(function (t) { return t.group === g; }) : toc;
     var i = list.findIndex(function (t) { return t.id === what; }), n = list.length;
-    what = list[(i + d + n) % n].id; draw(); new Image().src = './sheets/' + font + '-' + V + '/' + list[(i + 2 * d + 2 * n) % n].id + '.webp';
+    what = list[(i + d + n) % n].id; draw(); new Image().src = './sheets/' + font + '-' + V + '/' + list[(i + 2 * d + 2 * n) % n].id + '.svg';
   }
   function pdfLib() { return libs || (libs = new Promise(function (ok, no) { document.head.append(el('script', { src: './vendor/pdf-lib.min.js', onload: function () { ok(window.PDFLib); }, onerror: function () { libs = null; no(new Error('pdf-lib')); } })); })); }
   function bytes() { return cache[font] || (cache[font] = fetch('./packs/' + font + '-' + V + '.pdf').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); }).catch(function (e) { delete cache[font]; throw e; })); }
